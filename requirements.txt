@@ -1,0 +1,11 @@
+streamlit
+pandas
+openpyxl
+nltk
+networkx
+python-louvain
+wordcloud
+matplotlib
+scikit-learn
+numpy
+Pillow
